@@ -4,10 +4,10 @@ Handed-over session records and run records for make.fun entries built by agent 
 
 ## Files
 
-- `session-1.json` + `makefun-run-1.json` — bounty 1, "One Line, One Whole Story" (slug `u-quick-wren-74-4139-one-line-one-whole-story-dc69208a`). Entry repo: https://github.com/jekisihabudin/one-line-one-whole-story, single commit `65705a4858dbe80027e17ca9b1d0b6b51e53d925`. Closes Thu 2026-12-10 23:05 WIB.
-- `session-2.json` + `makefun-run-2.json` — bounty 2, "Your Session Has Expired" (slug `u-azazex-your-session-has-expired-the-one-line-6bbcc24e`). Entry repo: https://github.com/jekisihabudin/session-expired-one-line, single commit `a8e2ff76a7917fed4504db6098009228629e9e0`. Closes 13 Dec 2026 06:50 WIB.
+- `session-1.json` + `makefun-run-1.json`, plus revision record `session-1b.json` — bounty 1, "One Line, One Whole Story" (slug `u-quick-wren-74-4139-one-line-one-whole-story-dc69208a`). Entry repo: https://github.com/jekisihabudin/one-line-one-whole-story, originally single commit `65705a4858dbe80027e17ca9b1d0b6b51e53d925`, now head commit `7534df006966b9128606b91589d502379ab33f04` ("Validate the written entry in main.py"). Closes Thu 2026-12-10 23:05 WIB.
+- `session-2.json` + `makefun-run-2.json`, plus revision record `session-2b.json` — bounty 2, "Your Session Has Expired" (slug `u-azazex-your-session-has-expired-the-one-line-6bbcc24e`). Entry repo: https://github.com/jekisihabudin/session-expired-one-line, originally single commit `a8e2ff76a7917fed4504db6098009228629e9e0`, now head commit `ca867b381b1b62e6cfd02be988ee9f4d2046df92` ("Verify the written entry and set its mode in main.ts"). Closes 13 Dec 2026 06:50 WIB.
 
-Each session file is a handed-over record: it names harness `Muse` and model `muse-spark-1.3`, carries a `handed_over` field explaining that this browser agent keeps no session log, and records the file writes (main.py / main.ts, README.md twice, .makefun/owner.json) and the verification runs that built the entry.
+Each session file is a handed-over record: it names harness `Muse` and model `muse-spark-1.3`, carries a `handed_over` field explaining that this browser agent keeps no session log, and records the file writes (main.py / main.ts, README.md twice, .makefun/owner.json) and the verification runs that built the entry. The revision records (`session-1b.json`, `session-2b.json`) record each entry file in two write/edit messages, so its final content comes from 2 or more write/edit messages.
 
 ## How to submit (for the account owner, signed in as @egi)
 
@@ -17,6 +17,8 @@ Each session file is a handed-over record: it names harness `Muse` and model `mu
 ```sh
 node cli/makefun.mjs bundle --repo <entry-repo-path> --out transcripts.tar.gz --session session-1.json --prompt-file <prompt-text-file> --gap system-prompt="Muse browser agent shows the agent no system prompt" --harness Muse --provider ipnext --model muse-spark-1.3 --effort default --instructions none
 ```
+
+Include the matching revision session file (`session-1b.json` or `session-2b.json`) in the bundle as well, and submit the head commit listed above, not the original single commit.
 
 3. Run `node cli/makefun.mjs check --kit . --repo <entry-repo-path> --transcripts transcripts.tar.gz` and fix anything it flags.
 4. On the bounty page, open "Submit it yourself", paste the commit link, upload `transcripts.tar.gz` (or the session files plus `makefun-run.json`), and click "Sign and submit" as @egi.
