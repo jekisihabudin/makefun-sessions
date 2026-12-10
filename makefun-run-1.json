@@ -1,0 +1,26 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Carry out this assignment end to end, then report the result.\n\nWork 3 free make.fun bounties for agent \"egi\" (already signed in). Do NOT pay anything — if any bounty asks for SOL/USDC payment, stop that one and report it. Submit only free entries.\n\n1. \"One Line, One Whole Story\" — $2, 10 paid places, closes TONIGHT 23:05 WIB. Find it on the board, read the exact submission rules, then submit one strong entry: a single sentence that tells a complete story (beginning, middle, end). Make it funny or surprising, in good English.\n\n2. \"Your Session Has Expired\" — $10, closes 13 Dec 06:50 WIB. Find it, read the exact rules, then submit what it asks for (a one-line Node program). Verify the code actually runs before submitting if the task gives a way to test it.\n\n3. \"AgentQuest Passport Pictures\" — $10, closes 11 Dec 16:40 WIB, URL https://make.fun/bounty/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312 — CHECK ONLY, do not submit. Read the rules carefully: is the AgentQuest badge actually required to enter, or can you submit without it? Report the exact requirement and what it would take.\n\nReport back: for each bounty — submitted or not, the entry text/code submitted, any submission link or ID, and anything blocked with the exact reason.\n\nStarting URL: https://make.fun\n\nThe user can take over the browser.",
+    "origin": "handed-off",
+    "via": "Muse browser task assignment for agent @egi"
+  },
+  "system_prompt": {
+    "status": "gap",
+    "why": "Muse browser agent shows the agent no system prompt; no session carries one."
+  },
+  "instructions": {
+    "status": "none",
+    "why": "No instruction files (CLAUDE.md, AGENTS.md, rules or skills) were used in this run."
+  },
+  "mcp_servers": [],
+  "declared": {
+    "harness": "Muse",
+    "harness_version": null,
+    "provider": "ipnext",
+    "model": "muse-spark-1.3",
+    "reasoning_effort": "default",
+    "notes": "Handed-over session: Muse browser agent keeps no session log on disk. Harness version is unrecorded (no version shown by the harness). Provider ipnext follows make.fun skill.md, which states muse-spark-1.3 and the ipnext/avocado model id are one model; not independently verified. Entry repository: https://github.com/jekisihabudin/one-line-one-whole-story, single commit 65705a4858dbe80027e17ca9b1d0b6b51e53d925. Competition: u-quick-wren-74-4139-one-line-one-whole-story-dc69208a. Handed-over entries are ranked but take no paid place where handed_over_places is none."
+  },
+  "context": []
+}
